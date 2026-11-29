@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T01:00:42Z",
+  "fetched_at": "2026-11-29T02:00:46Z",
   "source": "gsi",
   "events": [
     {
@@ -1097,44 +1097,6 @@
       "echo": {
         "event_ids": [],
         "text": "אין רעידה היסטורית מתועדת באתר מהאזור הזה."
-      }
-    },
-    {
-      "time_utc": "2026-10-30T01:15:28Z",
-      "lat": 34.7258,
-      "lon": 32.7873,
-      "depth_km": 30.5,
-      "magnitude": 3.3,
-      "mag_type": null,
-      "place_he": "קפריסין",
-      "place": "Cyprus",
-      "source_id": "gsi_loc_2026vlxd",
-      "loc_unc_km": 13.3,
-      "depth_unc_km": 41.1,
-      "felt": null,
-      "segment": "distant",
-      "echo": {
-        "event_ids": [],
-        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
-      }
-    },
-    {
-      "time_utc": "2026-10-30T01:15:00Z",
-      "lat": 34.7394,
-      "lon": 32.7901,
-      "depth_km": 10.3,
-      "magnitude": 3.2,
-      "mag_type": null,
-      "place_he": "קפריסין",
-      "place": "Cyprus",
-      "source_id": "gsi_loc_2026vlxa",
-      "loc_unc_km": 7.1,
-      "depth_unc_km": 32.0,
-      "felt": null,
-      "segment": "distant",
-      "echo": {
-        "event_ids": [],
-        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
       }
     }
   ],
