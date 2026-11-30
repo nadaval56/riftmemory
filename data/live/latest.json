@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T14:00:42Z",
+  "fetched_at": "2026-11-30T15:00:38Z",
   "source": "gsi",
   "events": [
     {
@@ -7,7 +7,7 @@
       "lat": 35.9855,
       "lon": 35.3815,
       "depth_km": 10.6,
-      "magnitude": 2.4,
+      "magnitude": 2.7,
       "mag_type": "ml",
       "place_he": "ליד חוף סוריה",
       "place": "Near The Coast Of Syria",
