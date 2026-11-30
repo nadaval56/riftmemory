@@ -1,8 +1,20 @@
 {
-  "fetched_at": "2026-11-30T03:00:36Z",
+  "fetched_at": "2026-11-30T04:00:32Z",
   "source": "usgs",
   "min_mag": 7.0,
   "events": [
+    {
+      "time_utc": "2026-11-30T03:07:41Z",
+      "lat": 51.7693,
+      "lon": 177.1494,
+      "depth_km": 10.0,
+      "magnitude": 7.4,
+      "mag_type": "mww",
+      "place_he": null,
+      "place": "295 km ESE of Attu Station, Alaska",
+      "source_id": "us6000uee5",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"
+    },
     {
       "time_utc": "2026-10-22T14:33:40Z",
       "lat": 32.3547,
