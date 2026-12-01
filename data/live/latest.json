@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T06:00:34Z",
+  "fetched_at": "2026-12-01T07:00:41Z",
   "source": "gsi",
   "events": [
     {
@@ -1103,25 +1103,6 @@
           "1927-dead-sea"
         ],
         "text": "זה האזור שנקרע ב-1834 וב-1927."
-      }
-    },
-    {
-      "time_utc": "2026-11-01T06:20:25Z",
-      "lat": 35.2044,
-      "lon": 34.6553,
-      "depth_km": 30.0,
-      "magnitude": 3.3,
-      "mag_type": null,
-      "place_he": "מזרח הים התיכון",
-      "place": "E.Mediter.-Sea",
-      "source_id": "gsi_loc_2026vpzi",
-      "loc_unc_km": 6.0,
-      "depth_unc_km": 6.1,
-      "felt": null,
-      "segment": "distant",
-      "echo": {
-        "event_ids": [],
-        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
       }
     }
   ]
