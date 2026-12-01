@@ -1,18 +1,20 @@
 {
-  "fetched_at": "2026-12-01T05:00:35Z",
+  "fetched_at": "2026-12-01T06:00:34Z",
   "source": "gsi",
   "events": [
     {
-      "time_utc": "2026-11-30T22:48:39Z",
-      "lat": 35.274,
-      "lon": 35.15,
-      "depth_km": 8.4,
-      "magnitude": 2.0,
-      "mag_type": "ml",
-      "place_he": "ליד חוף סוריה",
-      "place": "Near The Coast Of Syria",
-      "source_id": "20261130_0000370",
-      "provider": "emsc",
+      "time_utc": "2026-11-30T22:48:41Z",
+      "lat": 35.0706,
+      "lon": 35.1285,
+      "depth_km": 116.2,
+      "magnitude": 3.2,
+      "mag_type": null,
+      "place_he": "מזרח הים התיכון",
+      "place": "E.Mediter.-Sea",
+      "source_id": "gsi_loc_2026xsuy",
+      "loc_unc_km": 13.1,
+      "depth_unc_km": 23.2,
+      "felt": null,
       "segment": "distant",
       "echo": {
         "event_ids": [],
@@ -20,16 +22,18 @@
       }
     },
     {
-      "time_utc": "2026-11-30T13:47:17Z",
-      "lat": 35.9855,
-      "lon": 35.3815,
-      "depth_km": 10.6,
-      "magnitude": 2.7,
-      "mag_type": "ml",
-      "place_he": "ליד חוף סוריה",
-      "place": "Near The Coast Of Syria",
-      "source_id": "20261130_0000196",
-      "provider": "emsc",
+      "time_utc": "2026-11-30T13:47:21Z",
+      "lat": 35.6241,
+      "lon": 35.324,
+      "depth_km": 124.9,
+      "magnitude": 3.1,
+      "mag_type": null,
+      "place_he": "מזרח הים התיכון",
+      "place": "E.Mediter.-Sea",
+      "source_id": "gsi_loc_2026xscx",
+      "loc_unc_km": 26.3,
+      "depth_unc_km": 47.9,
+      "felt": null,
       "segment": "distant",
       "echo": {
         "event_ids": [],
@@ -1120,9 +1124,5 @@
         "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
       }
     }
-  ],
-  "supplement": {
-    "source": "emsc",
-    "since": "2026-11-28T03:02:21Z"
-  }
+  ]
 }
