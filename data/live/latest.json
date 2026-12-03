@@ -1,7 +1,26 @@
 {
-  "fetched_at": "2026-12-03T06:00:42Z",
+  "fetched_at": "2026-12-03T07:00:39Z",
   "source": "gsi",
   "events": [
+    {
+      "time_utc": "2026-12-02T23:05:29Z",
+      "lat": 34.7507,
+      "lon": 32.6288,
+      "depth_km": 12.4,
+      "magnitude": 3.1,
+      "mag_type": null,
+      "place_he": "קפריסין",
+      "place": "Cyprus",
+      "source_id": "gsi_loc_2026xwnn",
+      "loc_unc_km": 2.8,
+      "depth_unc_km": 4.2,
+      "felt": null,
+      "segment": "distant",
+      "echo": {
+        "event_ids": [],
+        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
+      }
+    },
     {
       "time_utc": "2026-12-02T23:02:33Z",
       "lat": 34.7644,
