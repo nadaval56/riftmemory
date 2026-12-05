@@ -1,24 +1,7 @@
 {
-  "fetched_at": "2026-12-05T14:00:36Z",
+  "fetched_at": "2026-12-05T15:00:47Z",
   "source": "gsi",
   "events": [
-    {
-      "time_utc": "2026-12-05T05:24:34Z",
-      "lat": 34.7562,
-      "lon": 34.1902,
-      "depth_km": 5.3,
-      "magnitude": 2.2,
-      "mag_type": "ml",
-      "place_he": "אזור קפריסין",
-      "place": "Cyprus Region",
-      "source_id": "20261205_0000092",
-      "provider": "emsc",
-      "segment": "distant",
-      "echo": {
-        "event_ids": [],
-        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
-      }
-    },
     {
       "time_utc": "2026-12-02T23:40:36Z",
       "lat": 34.8744,
@@ -997,9 +980,5 @@
         "text": "זה האזור שנקרע ב-1834 וב-1927."
       }
     }
-  ],
-  "supplement": {
-    "source": "emsc",
-    "since": "2026-12-02T23:40:36Z"
-  }
+  ]
 }
