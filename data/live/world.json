@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T20:39:48Z",
+  "fetched_at": "2026-12-06T21:00:38Z",
   "source": "usgs",
   "min_mag": 7.0,
   "events": [
@@ -182,18 +182,6 @@
       "place": "2025 Aomori Prefecture, Japan Earthquake",
       "source_id": "us6000rtdt",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rtdt"
-    },
-    {
-      "time_utc": "2025-12-06T20:41:49Z",
-      "lat": 60.3127,
-      "lon": -139.5412,
-      "depth_km": 10.3,
-      "magnitude": 7.0,
-      "mag_type": "mww",
-      "place_he": null,
-      "place": "2025 Hubbard Glacier Earthquake",
-      "source_id": "us6000rsy1",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rsy1"
     }
   ]
 }
