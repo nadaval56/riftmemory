@@ -1,7 +1,29 @@
 {
-  "fetched_at": "2026-12-06T09:00:37Z",
+  "fetched_at": "2026-12-06T10:00:37Z",
   "source": "gsi",
   "events": [
+    {
+      "time_utc": "2026-12-04T09:46:49Z",
+      "lat": 31.3214,
+      "lon": 35.4662,
+      "depth_km": 24.6,
+      "magnitude": 2.0,
+      "mag_type": null,
+      "place_he": "אגן ים המלח",
+      "place": "Dead-Sea-Basin",
+      "source_id": "gsi_loc_2026xzey",
+      "loc_unc_km": 1.5,
+      "depth_unc_km": 0.8,
+      "felt": null,
+      "segment": "dead-sea",
+      "echo": {
+        "event_ids": [
+          "1834-jerusalem",
+          "1927-dead-sea"
+        ],
+        "text": "זה האזור שנקרע ב-1834 וב-1927."
+      }
+    },
     {
       "time_utc": "2026-12-04T08:22:51Z",
       "lat": 28.5692,
