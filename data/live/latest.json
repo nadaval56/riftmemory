@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T16:00:36Z",
+  "fetched_at": "2026-12-07T17:00:43Z",
   "source": "gsi",
   "events": [
     {
@@ -1013,25 +1013,6 @@
           "1927-dead-sea"
         ],
         "text": "זה האזור שנקרע ב-1834 וב-1927."
-      }
-    },
-    {
-      "time_utc": "2026-11-07T16:05:50Z",
-      "lat": 33.5167,
-      "lon": 35.5883,
-      "depth_km": 6.7,
-      "magnitude": 2.0,
-      "mag_type": null,
-      "place_he": null,
-      "place": "Roum",
-      "source_id": "gsi_loc_2026wbuz",
-      "loc_unc_km": 2.3,
-      "depth_unc_km": 2.5,
-      "felt": null,
-      "segment": "lebanon",
-      "echo": {
-        "event_ids": [],
-        "text": "אין רעידה היסטורית מתועדת באתר מהאזור הזה."
       }
     }
   ]
