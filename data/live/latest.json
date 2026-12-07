@@ -1,22 +1,24 @@
 {
-  "fetched_at": "2026-12-07T06:00:33Z",
+  "fetched_at": "2026-12-07T07:00:34Z",
   "source": "gsi",
   "events": [
     {
-      "time_utc": "2026-12-05T05:24:34Z",
-      "lat": 34.7562,
-      "lon": 34.1902,
-      "depth_km": 5.3,
-      "magnitude": 2.2,
-      "mag_type": "ml",
-      "place_he": "אזור קפריסין",
-      "place": "Cyprus Region",
-      "source_id": "20261205_0000092",
-      "provider": "emsc",
-      "segment": "distant",
+      "time_utc": "2026-12-07T00:17:32Z",
+      "lat": 34.0158,
+      "lon": 35.7024,
+      "depth_km": 7.6,
+      "magnitude": 2.4,
+      "mag_type": null,
+      "place_he": "לבנון",
+      "place": "Lebanon",
+      "source_id": "gsi_loc_2026yeaa",
+      "loc_unc_km": 3.8,
+      "depth_unc_km": 3.3,
+      "felt": null,
+      "segment": "lebanon",
       "echo": {
         "event_ids": [],
-        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
+        "text": "אין רעידה היסטורית מתועדת באתר מהאזור הזה."
       }
     },
     {
@@ -1013,9 +1015,5 @@
         "text": "הרעידה מחוץ למקטעי השבר שמסומנים באתר."
       }
     }
-  ],
-  "supplement": {
-    "source": "emsc",
-    "since": "2026-12-04T09:46:49Z"
-  }
+  ]
 }
