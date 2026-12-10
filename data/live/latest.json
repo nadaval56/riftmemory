@@ -1,7 +1,24 @@
 {
-  "fetched_at": "2026-12-09T23:00:39Z",
+  "fetched_at": "2026-12-10T00:00:44Z",
   "source": "gsi",
   "events": [
+    {
+      "time_utc": "2026-12-09T23:28:53Z",
+      "lat": 34.7913,
+      "lon": 34.1029,
+      "depth_km": 26.0,
+      "magnitude": 2.7,
+      "mag_type": "ml",
+      "place_he": "אזור קפריסין",
+      "place": "Cyprus Region",
+      "source_id": "20261209_0000293",
+      "provider": "emsc",
+      "segment": "distant",
+      "echo": {
+        "event_ids": [],
+        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
+      }
+    },
     {
       "time_utc": "2026-12-07T00:17:32Z",
       "lat": 34.0158,
@@ -952,25 +969,10 @@
         ],
         "text": "באזור הזה נקרע השבר גם ב-1068:"
       }
-    },
-    {
-      "time_utc": "2026-11-09T23:13:31Z",
-      "lat": 33.173,
-      "lon": 35.6066,
-      "depth_km": 14.3,
-      "magnitude": 2.1,
-      "mag_type": null,
-      "place_he": null,
-      "place": "Hula-Kinneret",
-      "source_id": "gsi_loc_2026wgbh",
-      "loc_unc_km": 1.2,
-      "depth_unc_km": 1.6,
-      "felt": null,
-      "segment": "lebanon",
-      "echo": {
-        "event_ids": [],
-        "text": "אין רעידה היסטורית מתועדת באתר מהאזור הזה."
-      }
     }
-  ]
+  ],
+  "supplement": {
+    "source": "emsc",
+    "since": "2026-12-07T00:17:32Z"
+  }
 }
