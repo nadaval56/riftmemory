@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-10T07:00:47Z",
+  "fetched_at": "2026-12-10T08:00:37Z",
   "source": "gsi",
   "events": [
     {
       "time_utc": "2026-12-09T23:28:53Z",
-      "lat": 34.7913,
-      "lon": 34.1029,
-      "depth_km": 26.0,
+      "lat": 34.9319,
+      "lon": 34.0754,
+      "depth_km": 9.7,
       "magnitude": 2.7,
       "mag_type": "ml",
       "place_he": "אזור קפריסין",
