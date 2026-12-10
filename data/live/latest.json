@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T16:00:43Z",
+  "fetched_at": "2026-12-10T17:00:44Z",
   "source": "gsi",
   "events": [
     {
@@ -943,27 +943,6 @@
       "echo": {
         "event_ids": [],
         "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
-      }
-    },
-    {
-      "time_utc": "2026-11-10T16:45:14Z",
-      "lat": 28.7597,
-      "lon": 34.836,
-      "depth_km": 9.3,
-      "magnitude": 2.8,
-      "mag_type": null,
-      "place_he": "מפרץ אילת",
-      "place": "Aragonese-Deep",
-      "source_id": "gsi_loc_2026whkj",
-      "loc_unc_km": 12.8,
-      "depth_unc_km": 3.8,
-      "felt": null,
-      "segment": "arava",
-      "echo": {
-        "event_ids": [
-          "1068-near-east"
-        ],
-        "text": "באזור הזה נקרע השבר גם ב-1068:"
       }
     }
   ],
