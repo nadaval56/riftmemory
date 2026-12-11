@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T06:00:41Z",
+  "fetched_at": "2026-12-11T07:00:49Z",
   "source": "usgs",
   "min_mag": 7.0,
   "events": [
@@ -29,13 +29,13 @@
     },
     {
       "time_utc": "2026-10-09T17:56:05Z",
-      "lat": 7.6069,
-      "lon": -80.7566,
+      "lat": 7.5803,
+      "lon": -80.7906,
       "depth_km": 10.0,
       "magnitude": 7.7,
       "mag_type": "mww",
       "place_he": null,
-      "place": "10 km WSW of Pitaloza Arriba, Panama",
+      "place": "15 km WSW of Pitaloza Arriba, Panama",
       "source_id": "us6000u18k",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u18k"
     },
