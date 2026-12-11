@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T11:00:52Z",
+  "fetched_at": "2026-12-11T12:00:37Z",
   "source": "gsi",
   "events": [
     {
@@ -860,25 +860,6 @@
       "source_id": "gsi_loc_2026wjnj",
       "loc_unc_km": 14.6,
       "depth_unc_km": 8.4,
-      "felt": null,
-      "segment": "distant",
-      "echo": {
-        "event_ids": [],
-        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
-      }
-    },
-    {
-      "time_utc": "2026-11-11T11:26:55Z",
-      "lat": 33.6709,
-      "lon": 36.9493,
-      "depth_km": 2.2,
-      "magnitude": 2.7,
-      "mag_type": null,
-      "place_he": "תדמור (סוריה)",
-      "place": "Palmira",
-      "source_id": "gsi_loc_2026wivu",
-      "loc_unc_km": 6.3,
-      "depth_unc_km": 8.9,
       "felt": null,
       "segment": "distant",
       "echo": {
