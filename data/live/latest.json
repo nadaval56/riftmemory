@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T20:00:35Z",
+  "fetched_at": "2026-12-11T21:00:34Z",
   "source": "gsi",
   "events": [
     {
@@ -820,46 +820,6 @@
       "source_id": "gsi_loc_2026wkks",
       "loc_unc_km": 12.4,
       "depth_unc_km": 7.5,
-      "felt": null,
-      "segment": "distant",
-      "echo": {
-        "event_ids": [],
-        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
-      }
-    },
-    {
-      "time_utc": "2026-11-11T20:41:44Z",
-      "lat": 29.4663,
-      "lon": 34.8995,
-      "depth_km": 22.2,
-      "magnitude": 2.2,
-      "mag_type": null,
-      "place_he": "מפרץ אילת",
-      "place": "Elat-Deep",
-      "source_id": "gsi_loc_2026wjoh",
-      "loc_unc_km": 4.8,
-      "depth_unc_km": 1.4,
-      "felt": null,
-      "segment": "arava",
-      "echo": {
-        "event_ids": [
-          "1068-near-east"
-        ],
-        "text": "באזור הזה נקרע השבר גם ב-1068:"
-      }
-    },
-    {
-      "time_utc": "2026-11-11T20:14:08Z",
-      "lat": 27.4304,
-      "lon": 35.0026,
-      "depth_km": 28.7,
-      "magnitude": 2.9,
-      "mag_type": null,
-      "place_he": null,
-      "place": "Red-Sea",
-      "source_id": "gsi_loc_2026wjnj",
-      "loc_unc_km": 14.6,
-      "depth_unc_km": 8.4,
       "felt": null,
       "segment": "distant",
       "echo": {
