@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T09:00:40Z",
+  "fetched_at": "2026-12-11T10:00:41Z",
   "source": "gsi",
   "events": [
     {
@@ -884,27 +884,6 @@
       "echo": {
         "event_ids": [],
         "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
-      }
-    },
-    {
-      "time_utc": "2026-11-11T09:24:52Z",
-      "lat": 29.3529,
-      "lon": 34.8234,
-      "depth_km": 15.6,
-      "magnitude": 4.5,
-      "mag_type": null,
-      "place_he": "מפרץ אילת",
-      "place": "Elat-Deep",
-      "source_id": "gsi_loc_2026wirs",
-      "loc_unc_km": 4.6,
-      "depth_unc_km": 2.1,
-      "felt": "felt",
-      "segment": "arava",
-      "echo": {
-        "event_ids": [
-          "1068-near-east"
-        ],
-        "text": "באזור הזה נקרע השבר גם ב-1068:"
       }
     }
   ],
