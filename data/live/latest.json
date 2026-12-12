@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T07:00:37Z",
+  "fetched_at": "2026-12-12T08:00:35Z",
   "source": "gsi",
   "events": [
     {
@@ -806,25 +806,6 @@
           "1927-dead-sea"
         ],
         "text": "זה האזור שנקרע ב-1834 וב-1927."
-      }
-    },
-    {
-      "time_utc": "2026-11-12T07:53:27Z",
-      "lat": 27.5608,
-      "lon": 34.7984,
-      "depth_km": 5.4,
-      "magnitude": 3.5,
-      "mag_type": null,
-      "place_he": null,
-      "place": "Red-Sea",
-      "source_id": "gsi_loc_2026wkks",
-      "loc_unc_km": 12.4,
-      "depth_unc_km": 7.5,
-      "felt": null,
-      "segment": "distant",
-      "echo": {
-        "event_ids": [],
-        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
       }
     }
   ],
