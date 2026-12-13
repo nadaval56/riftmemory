@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T06:00:34Z",
+  "fetched_at": "2026-12-13T07:00:35Z",
   "source": "gsi",
   "events": [
     {
@@ -14,6 +14,25 @@
       "source_id": "gsi_loc_2026ypkt",
       "loc_unc_km": 4.4,
       "depth_unc_km": 7.4,
+      "felt": null,
+      "segment": "distant",
+      "echo": {
+        "event_ids": [],
+        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
+      }
+    },
+    {
+      "time_utc": "2026-12-11T23:52:30Z",
+      "lat": 32.9501,
+      "lon": 34.9727,
+      "depth_km": 11.2,
+      "magnitude": 2.6,
+      "mag_type": null,
+      "place_he": null,
+      "place": "Carmel-Tirza",
+      "source_id": "gsi_loc_2026ynfh",
+      "loc_unc_km": 0.9,
+      "depth_unc_km": 1.7,
       "felt": null,
       "segment": "distant",
       "echo": {
