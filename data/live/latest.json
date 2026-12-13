@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T15:00:38Z",
+  "fetched_at": "2026-12-13T16:00:31Z",
   "source": "gsi",
   "events": [
     {
@@ -19,6 +19,28 @@
       "echo": {
         "event_ids": [],
         "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
+      }
+    },
+    {
+      "time_utc": "2026-12-12T12:04:45Z",
+      "lat": 32.5373,
+      "lon": 35.558,
+      "depth_km": 17.9,
+      "magnitude": 2.2,
+      "mag_type": null,
+      "place_he": "בקעת הירדן",
+      "place": "Jordan-Valley",
+      "source_id": "gsi_loc_2026yods",
+      "loc_unc_km": 0.7,
+      "depth_unc_km": 1.0,
+      "felt": null,
+      "segment": "jordan-valley",
+      "echo": {
+        "event_ids": [
+          "0749-shviit",
+          "1033-jordan-valley"
+        ],
+        "text": "זה האזור שנקרע בסביבות 749 וב-1033."
       }
     },
     {
