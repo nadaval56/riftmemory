@@ -1,7 +1,41 @@
 {
-  "fetched_at": "2026-12-13T04:00:37Z",
+  "fetched_at": "2026-12-13T05:00:39Z",
   "source": "gsi",
   "events": [
+    {
+      "time_utc": "2026-12-13T04:51:23Z",
+      "lat": 34.3988,
+      "lon": 32.999,
+      "depth_km": 5.0,
+      "magnitude": 2.1,
+      "mag_type": "ml",
+      "place_he": "אזור קפריסין",
+      "place": "Cyprus Region",
+      "source_id": "20261213_0000055",
+      "provider": "emsc",
+      "segment": "distant",
+      "echo": {
+        "event_ids": [],
+        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
+      }
+    },
+    {
+      "time_utc": "2026-12-13T04:35:18Z",
+      "lat": 34.2583,
+      "lon": 32.6265,
+      "depth_km": 25.5,
+      "magnitude": 4.1,
+      "mag_type": "mw",
+      "place_he": "אזור קפריסין",
+      "place": "Cyprus Region",
+      "source_id": "20261213_0000051",
+      "provider": "emsc",
+      "segment": "distant",
+      "echo": {
+        "event_ids": [],
+        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
+      }
+    },
     {
       "time_utc": "2026-12-10T08:03:17Z",
       "lat": 35.8482,
