@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T16:00:38Z",
+  "fetched_at": "2026-12-14T17:00:38Z",
   "source": "gsi",
   "events": [
     {
@@ -791,25 +791,6 @@
       "source_id": "gsi_loc_2026wovk",
       "loc_unc_km": 6.3,
       "depth_unc_km": 27.1,
-      "felt": null,
-      "segment": "distant",
-      "echo": {
-        "event_ids": [],
-        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
-      }
-    },
-    {
-      "time_utc": "2026-11-14T16:25:42Z",
-      "lat": 27.4576,
-      "lon": 35.0795,
-      "depth_km": 33.7,
-      "magnitude": 2.8,
-      "mag_type": null,
-      "place_he": null,
-      "place": "Red-Sea",
-      "source_id": "gsi_loc_2026wotv",
-      "loc_unc_km": 31.2,
-      "depth_unc_km": 31.8,
       "felt": null,
       "segment": "distant",
       "echo": {
