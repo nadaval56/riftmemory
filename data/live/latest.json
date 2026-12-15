@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T20:00:32Z",
+  "fetched_at": "2026-12-15T21:00:39Z",
   "source": "gsi",
   "events": [
     {
@@ -773,25 +773,6 @@
       "echo": {
         "event_ids": [],
         "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
-      }
-    },
-    {
-      "time_utc": "2026-11-15T20:23:59Z",
-      "lat": 33.857,
-      "lon": 35.6004,
-      "depth_km": 7.9,
-      "magnitude": 2.2,
-      "mag_type": null,
-      "place_he": null,
-      "place": "Roum",
-      "source_id": "gsi_loc_2026wqxu",
-      "loc_unc_km": 4.0,
-      "depth_unc_km": 3.4,
-      "felt": null,
-      "segment": "lebanon",
-      "echo": {
-        "event_ids": [],
-        "text": "אין רעידה היסטורית מתועדת באתר מהאזור הזה."
       }
     }
   ],
