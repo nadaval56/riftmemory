@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T09:00:28Z",
+  "fetched_at": "2026-12-16T10:00:33Z",
   "source": "gsi",
   "events": [
     {
@@ -137,6 +137,25 @@
           "1068-near-east"
         ],
         "text": "באזור הזה נקרע השבר גם ב-1068:"
+      }
+    },
+    {
+      "time_utc": "2026-12-09T23:28:55Z",
+      "lat": 34.5126,
+      "lon": 34.4826,
+      "depth_km": 0.2,
+      "magnitude": 2.9,
+      "mag_type": null,
+      "place_he": "מזרח הים התיכון",
+      "place": "E.Mediter.-Sea",
+      "source_id": "gsi_loc_2026yjmm",
+      "loc_unc_km": 8.1,
+      "depth_unc_km": 16.2,
+      "felt": null,
+      "segment": "distant",
+      "echo": {
+        "event_ids": [],
+        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
       }
     },
     {
