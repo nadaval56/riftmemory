@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T15:00:32Z",
+  "fetched_at": "2026-12-17T16:00:31Z",
   "source": "gsi",
   "events": [
     {
@@ -699,25 +699,6 @@
       "echo": {
         "event_ids": [],
         "text": "אין רעידה היסטורית מתועדת באתר מהאזור הזה."
-      }
-    },
-    {
-      "time_utc": "2026-11-17T15:55:34Z",
-      "lat": 29.2815,
-      "lon": 32.624,
-      "depth_km": 108.0,
-      "magnitude": 3.0,
-      "mag_type": null,
-      "place_he": "מפרץ סואץ",
-      "place": "Suez",
-      "source_id": "gsi_loc_2026wugt",
-      "loc_unc_km": 20.7,
-      "depth_unc_km": 51.7,
-      "felt": null,
-      "segment": "distant",
-      "echo": {
-        "event_ids": [],
-        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
       }
     }
   ]
