@@ -1,39 +1,24 @@
 {
-  "fetched_at": "2026-12-17T04:00:34Z",
+  "fetched_at": "2026-12-17T05:00:23Z",
   "source": "gsi",
   "events": [
     {
-      "time_utc": "2026-12-13T07:34:29Z",
-      "lat": 34.8226,
-      "lon": 33.9217,
-      "depth_km": 32.2,
-      "magnitude": 2.2,
-      "mag_type": "ml",
-      "place_he": "אזור קפריסין",
-      "place": "Cyprus Region",
-      "source_id": "20261213_0000095",
-      "provider": "emsc",
-      "segment": "distant",
+      "time_utc": "2026-12-16T22:09:42Z",
+      "lat": 33.5859,
+      "lon": 35.0282,
+      "depth_km": 9.1,
+      "magnitude": 2.3,
+      "mag_type": null,
+      "place_he": "מזרח הים התיכון",
+      "place": "E.Mediter.-Sea",
+      "source_id": "gsi_loc_2026ywhz",
+      "loc_unc_km": 1.9,
+      "depth_unc_km": 2.7,
+      "felt": null,
+      "segment": null,
       "echo": {
         "event_ids": [],
-        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
-      }
-    },
-    {
-      "time_utc": "2026-12-13T04:51:24Z",
-      "lat": 34.4095,
-      "lon": 32.953,
-      "depth_km": 5.0,
-      "magnitude": 2.0,
-      "mag_type": "ml",
-      "place_he": "אזור קפריסין",
-      "place": "Cyprus Region",
-      "source_id": "20261213_0000055",
-      "provider": "emsc",
-      "segment": "distant",
-      "echo": {
-        "event_ids": [],
-        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
+        "text": "הרעידה מחוץ למקטעי השבר שמסומנים באתר."
       }
     },
     {
@@ -754,9 +739,5 @@
         "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
       }
     }
-  ],
-  "supplement": {
-    "source": "emsc",
-    "since": "2026-12-13T04:35:23Z"
-  }
+  ]
 }
