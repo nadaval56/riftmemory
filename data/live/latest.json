@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T00:38:35Z",
+  "fetched_at": "2026-12-19T01:00:29Z",
   "source": "gsi",
   "events": [
     {
@@ -623,25 +623,6 @@
       "echo": {
         "event_ids": [],
         "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
-      }
-    },
-    {
-      "time_utc": "2026-11-19T00:50:43Z",
-      "lat": 33.3086,
-      "lon": 35.3953,
-      "depth_km": 4.4,
-      "magnitude": 2.1,
-      "mag_type": null,
-      "place_he": "לבנון",
-      "place": "Lebanon",
-      "source_id": "gsi_loc_2026wwus",
-      "loc_unc_km": 1.5,
-      "depth_unc_km": 1.6,
-      "felt": null,
-      "segment": "lebanon",
-      "echo": {
-        "event_ids": [],
-        "text": "אין רעידה היסטורית מתועדת באתר מהאזור הזה."
       }
     }
   ]
