@@ -1,7 +1,26 @@
 {
-  "fetched_at": "2026-12-21T13:00:35Z",
+  "fetched_at": "2026-12-21T14:00:36Z",
   "source": "gsi",
   "events": [
+    {
+      "time_utc": "2026-12-20T17:11:30Z",
+      "lat": 28.6281,
+      "lon": 34.2993,
+      "depth_km": 7.7,
+      "magnitude": 2.6,
+      "mag_type": null,
+      "place_he": "סיני",
+      "place": "Sinai",
+      "source_id": "gsi_loc_2026zdid",
+      "loc_unc_km": 16.5,
+      "depth_unc_km": 22.1,
+      "felt": null,
+      "segment": null,
+      "echo": {
+        "event_ids": [],
+        "text": "הרעידה מחוץ למקטעי השבר שמסומנים באתר."
+      }
+    },
     {
       "time_utc": "2026-12-19T14:58:57Z",
       "lat": 28.2216,
