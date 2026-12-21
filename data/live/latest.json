@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T08:00:35Z",
+  "fetched_at": "2026-12-21T09:00:31Z",
   "source": "gsi",
   "events": [
     {
@@ -60,6 +60,28 @@
           "1927-dead-sea"
         ],
         "text": "זה האזור שנקרע ב-1834 וב-1927."
+      }
+    },
+    {
+      "time_utc": "2026-12-17T14:03:36Z",
+      "lat": 33.0777,
+      "lon": 35.6407,
+      "depth_km": 16.7,
+      "magnitude": 2.2,
+      "mag_type": null,
+      "place_he": null,
+      "place": "Hula-Kinneret",
+      "source_id": "gsi_loc_2026yxnu",
+      "loc_unc_km": 3.1,
+      "depth_unc_km": 3.2,
+      "felt": null,
+      "segment": "galilee",
+      "echo": {
+        "event_ids": [
+          "1759-galilee-lebanon",
+          "1837-safed"
+        ],
+        "text": "זה האזור שנקרע ב-1759 וב-1837."
       }
     },
     {
