@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T21:00:33Z",
+  "fetched_at": "2026-12-23T22:00:32Z",
   "source": "gsi",
   "events": [
     {
@@ -720,25 +720,6 @@
       "source_id": "gsi_loc_2026xfxv",
       "loc_unc_km": 2.9,
       "depth_unc_km": 12.4,
-      "felt": null,
-      "segment": "distant",
-      "echo": {
-        "event_ids": [],
-        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
-      }
-    },
-    {
-      "time_utc": "2026-11-23T21:59:49Z",
-      "lat": 29.2452,
-      "lon": 32.7185,
-      "depth_km": 118.9,
-      "magnitude": 2.7,
-      "mag_type": null,
-      "place_he": "מפרץ סואץ",
-      "place": "Suez",
-      "source_id": "gsi_loc_2026xfve",
-      "loc_unc_km": 18.0,
-      "depth_unc_km": 52.3,
       "felt": null,
       "segment": "distant",
       "echo": {
