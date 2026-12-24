@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T06:00:31Z",
+  "fetched_at": "2026-12-24T07:00:32Z",
   "source": "gsi",
   "events": [
     {
@@ -38,6 +38,28 @@
       "echo": {
         "event_ids": [],
         "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
+      }
+    },
+    {
+      "time_utc": "2026-12-23T17:48:05Z",
+      "lat": 32.9462,
+      "lon": 35.608,
+      "depth_km": 18.4,
+      "magnitude": 2.0,
+      "mag_type": null,
+      "place_he": null,
+      "place": "Hula-Kinneret",
+      "source_id": "gsi_loc_2026zixk",
+      "loc_unc_km": 1.4,
+      "depth_unc_km": 1.7,
+      "felt": null,
+      "segment": "galilee",
+      "echo": {
+        "event_ids": [
+          "1759-galilee-lebanon",
+          "1837-safed"
+        ],
+        "text": "זה האזור שנקרע ב-1759 וב-1837."
       }
     },
     {
