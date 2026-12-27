@@ -1,22 +1,46 @@
 {
-  "fetched_at": "2026-12-27T06:00:31Z",
+  "fetched_at": "2026-12-27T07:00:33Z",
   "source": "gsi",
   "events": [
     {
-      "time_utc": "2026-12-26T08:11:18Z",
-      "lat": 34.9462,
-      "lon": 32.957,
-      "depth_km": 56.9,
-      "magnitude": 2.5,
-      "mag_type": "ml",
-      "place_he": "אזור קפריסין",
-      "place": "Cyprus Region",
-      "source_id": "20261226_0000091",
-      "provider": "emsc",
-      "segment": "distant",
+      "time_utc": "2026-12-25T22:35:33Z",
+      "lat": 31.9475,
+      "lon": 35.5001,
+      "depth_km": 11.5,
+      "magnitude": 2.1,
+      "mag_type": null,
+      "place_he": "מזרח השומרון",
+      "place": "E.Shomron",
+      "source_id": "gsi_loc_2026zmza",
+      "loc_unc_km": 1.7,
+      "depth_unc_km": 1.2,
+      "felt": null,
+      "segment": "jordan-valley",
+      "echo": {
+        "event_ids": [
+          "0749-shviit",
+          "1033-jordan-valley"
+        ],
+        "text": "זה האזור שנקרע בסביבות 749 וב-1033."
+      }
+    },
+    {
+      "time_utc": "2026-12-25T14:02:27Z",
+      "lat": 27.8841,
+      "lon": 34.2371,
+      "depth_km": 67.0,
+      "magnitude": 2.9,
+      "mag_type": null,
+      "place_he": "סיני",
+      "place": "Sinai",
+      "source_id": "gsi_loc_2026zmhy",
+      "loc_unc_km": 18.1,
+      "depth_unc_km": 29.4,
+      "felt": null,
+      "segment": null,
       "echo": {
         "event_ids": [],
-        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
+        "text": "הרעידה מחוץ למקטעי השבר שמסומנים באתר."
       }
     },
     {
@@ -709,9 +733,5 @@
         "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
       }
     }
-  ],
-  "supplement": {
-    "source": "emsc",
-    "since": "2026-12-24T03:24:42Z"
-  }
+  ]
 }
