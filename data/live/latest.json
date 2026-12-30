@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T22:00:30Z",
+  "fetched_at": "2026-12-30T23:00:31Z",
   "source": "gsi",
   "events": [
     {
@@ -690,25 +690,6 @@
       "source_id": "gsi_loc_2026xwnk",
       "loc_unc_km": 2.6,
       "depth_unc_km": 3.9,
-      "felt": null,
-      "segment": "distant",
-      "echo": {
-        "event_ids": [],
-        "text": "הרעידה רחוקה ממקטעי השבר שמסומנים באתר."
-      }
-    },
-    {
-      "time_utc": "2026-11-30T22:48:41Z",
-      "lat": 35.0706,
-      "lon": 35.1285,
-      "depth_km": 116.2,
-      "magnitude": 3.2,
-      "mag_type": null,
-      "place_he": "מזרח הים התיכון",
-      "place": "E.Mediter.-Sea",
-      "source_id": "gsi_loc_2026xsuy",
-      "loc_unc_km": 13.1,
-      "depth_unc_km": 23.2,
       "felt": null,
       "segment": "distant",
       "echo": {
