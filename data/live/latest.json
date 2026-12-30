@@ -1,7 +1,28 @@
 {
-  "fetched_at": "2026-12-30T10:00:37Z",
+  "fetched_at": "2026-12-30T11:00:32Z",
   "source": "gsi",
   "events": [
+    {
+      "time_utc": "2026-12-30T08:53:11Z",
+      "lat": 30.8671,
+      "lon": 35.3789,
+      "depth_km": 10.6,
+      "magnitude": 2.6,
+      "mag_type": null,
+      "place_he": "הערבה",
+      "place": "Arava",
+      "source_id": "gsi_loc_2026zvds",
+      "loc_unc_km": 2.0,
+      "depth_unc_km": 3.3,
+      "felt": null,
+      "segment": "arava",
+      "echo": {
+        "event_ids": [
+          "1068-near-east"
+        ],
+        "text": "באזור הזה נקרע השבר גם ב-1068:"
+      }
+    },
     {
       "time_utc": "2026-12-29T13:55:28Z",
       "lat": 32.9337,
